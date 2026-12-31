@@ -81,30 +81,7 @@ Overall view of supply chain business performance.
 - Top Products by Sales
 - Product Category Profitability
 - Customer Distribution by Market
-
-## 📁 Project Structure
-
-```text
-Supply-Chain-Analytics/
-│
-├── Python/
-│   └── data_cleaning.py
-│
-├── SQL/
-│   └── Supply_Chain_Analysis.sql
-│
-├── PowerBI/
-│   └── Supply_Chain_Dashboard.pbix
-│
-├── Screenshots/
-│   ├── Home.png
-│   ├── Sales_Profit.png
-│   ├── Orders_Delivery.png
-│   └── Customer_Product.png
-│
-└── README.md
-```
-
+- 
 ## 💡 Key Business Insights
 
 This project is designed to help businesses:
